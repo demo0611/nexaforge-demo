@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+<BaseLayout title="Services — NexaForge">
+  <Header />
+  <section class="split-hero">
+    <div class="container split-inner">
+      <div>
+        <span class="badge">Services</span>
+        <h1 class="split-title">What We Build</h1>
+        <p class="split-subtitle">From landing pages to full-stack SaaS applications, we deliver production-ready software at unprecedented speed.</p>
+      </div>
+      <div class="split-visual">
+        <div class="split-visual-inner">
+          <div class="visual-bar"><div class="visual-dot"></div><div class="visual-dot"></div><div class="visual-dot"></div></div>
+          <div style="padding:0.5rem 0;"><div class="visual-row"><div class="visual-block lg" style="background:linear-gradient(90deg,var(--primary),var(--secondary));"></div></div><div class="visual-row"><div class="visual-block" style="background:rgba(255,255,255,0.06);"></div><div class="visual-block lg" style="background:rgba(255,255,255,0.04);"></div></div><div class="visual-row"><div class="visual-block lg" style="background:rgba(99,102,241,0.15);"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="card feature-card"><div class="feature-icon">🌐</div><div class="feature-title">Web Applications</div><div class="feature-desc">Full-stack SaaS, dashboards, admin panels. React/Next.js + Node.js + PostgreSQL.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $2,000</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 3-5 days</span></div></div>
+        <div class="card feature-card"><div class="feature-icon">📱</div><div class="feature-title">Mobile Apps</div><div class="feature-desc">Cross-platform iOS/Android with React Native. Native performance, single codebase.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $3,500</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 5-7 days</span></div></div>
+        <div class="card feature-card"><div class="feature-icon">🤖</div><div class="feature-title">AI Integration</div><div class="feature-desc">Custom AI features, chatbots, data analysis. OpenAI/Claude + vector databases.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $1,500</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 2-3 days</span></div></div>
+        <div class="card feature-card"><div class="feature-icon">🐍</div><div class="feature-title">Python Automation</div><div class="feature-desc">Data pipelines, web scrapers, API integrations. Clean scripts, documented code.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $500</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 1 day</span></div></div>
+        <div class="card feature-card"><div class="feature-icon">🎨</div><div class="feature-title">Landing Pages</div><div class="feature-desc">High-converting marketing pages. Astro/Next.js, 99/100 Lighthouse, CMS included.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $800</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 1-2 days</span></div></div>
+        <div class="card feature-card"><div class="feature-icon">☁️</div><div class="feature-title">Cloud & DevOps</div><div class="feature-desc">AWS/GCP setup, CI/CD pipelines, Docker, Kubernetes. Production infrastructure.</div><div style="margin-top:1.5rem;"><span style="color:var(--primary);font-weight:700;">From $1,200</span><span style="color:var(--text-muted);font-size:0.8rem;"> · 2-3 days</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center"><h2 class="section-title">Simple Pricing</h2><p class="section-subtitle">No hidden fees. Pay for what you get.</p></div>
+      <div class="grid grid-3" style="margin-top:2rem;">
+        <div class="card pricing-card"><div class="pricing-name">Starter</div><div class="pricing-price">$999</div><div class="pricing-period">per project</div><div class="pricing-desc">Perfect for MVPs and landing pages</div><ul class="pricing-features"><li>Landing page or simple app</li><li>Responsive design</li><li>Basic SEO</li><li>7-day support</li><li>Source code</li></ul><a href="/contact/" class="btn btn-secondary btn-block">Get Started</a></div>
+        <div class="card pricing-card pricing-highlighted"><div class="pricing-name">Business</div><div class="pricing-price">$2,999</div><div class="pricing-period">per project</div><div class="pricing-desc">For growing businesses</div><ul class="pricing-features"><li>Multi-page web app</li><li>CMS integration</li><li>User authentication</li><li>30-day support</li><li>Source code</li><li>Performance audit</li></ul><a href="/contact/" class="btn btn-primary btn-block">Most Popular</a></div>
+        <div class="card pricing-card"><div class="pricing-name">Enterprise</div><div class="pricing-price">Custom</div><div class="pricing-period">per project</div><div class="pricing-desc">For large-scale applications</div><ul class="pricing-features"><li>Full-stack application</li><li>Custom backend & API</li><li>Database design</li><li>90-day support</li><li>Source code</li><li>Dedicated manager</li></ul><a href="/contact/" class="btn btn-secondary btn-block">Contact Us</a></div>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</BaseLayout>

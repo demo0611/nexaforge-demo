@@ -1,0 +1,10 @@
+---
+const items = ['React', 'Astro', 'Next.js', 'TypeScript', 'Python', 'Node.js', 'Tailwind', 'PostgreSQL', 'Docker', 'Vercel'];
+---
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      {[...items, ...items].map((item) => (<span class="marquee-item">{item}</span>))}
+    </div>
+  </div>
+</div>

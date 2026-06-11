@@ -1,0 +1,27 @@
+backend:
+  name: test-repo
+media_folder: "public/images"
+public_folder: "/images"
+collections:
+  - name: "posts"
+    label: "Blog Posts"
+    folder: "src/content/posts"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Publish Date", name: "pubDate", widget: "datetime" }
+      - { label: "Category", name: "category", widget: "select", options: ["Guide", "Engineering", "Automation", "Performance", "CMS", "Product"] }
+      - { label: "Read Time", name: "readTime", widget: "string", default: "5 min" }
+      - { label: "Body", name: "body", widget: "markdown" }
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "general"
+        label: "General"
+        file: "src/content/settings/general.yml"
+        fields:
+          - { label: "Site Name", name: "siteName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Contact Email", name: "email", widget: "string" }

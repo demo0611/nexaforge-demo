@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+<BaseLayout title="International — NexaForge">
+  <Header />
+  <section style="padding:8rem 0 4rem;background:white;">
+    <div style="max-width:1100px;margin:0 auto;padding:0 1.5rem;">
+      <div style="display:flex;gap:0.5rem;margin-bottom:1.5rem;">
+        <button style="padding:0.4rem 0.8rem;border-radius:999px;font-size:0.75rem;font-weight:600;border:1px solid #111;background:#111;color:white;">EN</button>
+        <button style="padding:0.4rem 0.8rem;border-radius:999px;font-size:0.75rem;font-weight:600;border:1px solid #ddd;background:white;color:#666;">中文</button>
+        <button style="padding:0.4rem 0.8rem;border-radius:999px;font-size:0.75rem;font-weight:600;border:1px solid #ddd;background:white;color:#666;">日本語</button>
+      </div>
+      <h1 style="font-size:clamp(2.5rem,5vw,4rem);font-weight:900;line-height:1.15;color:#111;">We Build Digital<br/>Experiences That<br/>Drive Growth</h1>
+      <p style="color:#666;font-size:1.1rem;margin-top:1.5rem;max-width:500px;line-height:1.8;">Global technology company specializing in AI-powered digital transformation.</p>
+      <div style="display:flex;gap:2rem;margin-top:2rem;">
+        <a href="#services" style="padding:0.5rem 0;color:#111;font-weight:600;font-size:0.9rem;text-decoration:none;">Services</a>
+        <a href="#work" style="padding:0.5rem 0;color:#111;font-weight:600;font-size:0.9rem;text-decoration:none;">Work</a>
+        <a href="#about" style="padding:0.5rem 0;color:#111;font-weight:600;font-size:0.9rem;text-decoration:none;">About</a>
+        <a href="#contact" style="padding:0.5rem 0;color:#111;font-weight:600;font-size:0.9rem;text-decoration:none;">Contact</a>
+      </div>
+    </div>
+  </section>
+  <section style="padding:5rem 0;background:#fafafa;">
+    <div style="max-width:1100px;margin:0 auto;padding:0 1.5rem;">
+      <div class="text-center" style="margin-bottom:3rem;"><h2 class="section-title" style="color:#111;">Our Services</h2><p class="section-subtitle">End-to-end digital solutions</p></div>
+      <div class="grid grid-3">
+        {[
+          {icon:'🌐',title:'Web Development',desc:'Custom websites built with modern frameworks.'},
+          {icon:'📱',title:'Mobile Apps',desc:'Cross-platform iOS and Android applications.'},
+          {icon:'🤖',title:'AI Integration',desc:'Custom AI features and intelligent automation.'},
+          {icon:'🎨',title:'UI/UX Design',desc:'User-centered design that converts.'},
+          {icon:'☁️',title:'Cloud & DevOps',desc:'AWS/GCP infrastructure and CI/CD pipelines.'},
+          {icon:'📊',title:'Data Analytics',desc:'Turn raw data into actionable insights.'},
+        ].map(s=>(
+          <div class="card" style="background:white;"><div style="font-size:2rem;margin-bottom:1rem;">{s.icon}</div><h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;color:#111;">{s.title}</h3><p style="color:#888;font-size:0.9rem;">{s.desc}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section style="padding:5rem 0;">
+    <div style="max-width:1100px;margin:0 auto;padding:0 1.5rem;">
+      <h2 class="section-title" style="color:#111;">Selected Work</h2>
+      {[
+        {title:'FinTrack',sub:'Financial Analytics Dashboard',desc:'Real-time financial analytics platform.',tags:['Next.js','TypeScript','PostgreSQL'],gradient:'linear-gradient(135deg,#1e40af,#3b82f6)'},
+        {title:'GreenStore',sub:'Sustainable E-commerce',desc:'Full e-commerce with AI recommendations.',tags:['Astro','React','Stripe'],gradient:'linear-gradient(135deg,#059669,#34d399)'},
+        {title:'MediBook',sub:'Healthcare Appointments',desc:'Booking platform serving 50+ clinics.',tags:['Vue.js','Node.js','MongoDB'],gradient:'linear-gradient(135deg,#7c3aed,#a78bfa)'},
+      ].map((c,i)=>(
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:5rem;">
+          <div style="border-radius:1rem;min-height:350px;background:{c.gradient};display:flex;align-items:flex-end;padding:2rem;">
+            <div style="display:flex;gap:1rem;width:100%;">{c.tags.map(t=>(<span style="background:rgba(0,0,0,0.4);backdrop-filter:blur(8px);border-radius:0.5rem;padding:0.5rem 0.75rem;font-size:0.8rem;color:white;">{t}</span>))}</div>
+          </div>
+          <div><h3 style="font-size:0.8rem;color:#999;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;">{c.sub}</h3><h2 style="font-size:2rem;font-weight:800;color:#111;margin:0.5rem 0 1rem;">{c.title}</h2><p style="color:#666;line-height:1.8;">{c.desc}</p></div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <section style="padding:5rem 0;background:#111;color:white;">
+    <div style="max-width:800px;margin:0 auto;padding:0 1.5rem;text-align:center;">
+      <h2 style="font-size:2.5rem;font-weight:900;">About NexaForge</h2>
+      <p style="color:#999;font-size:1.05rem;line-height:1.8;margin-top:1.5rem;">We are a team of designers, engineers, and strategists who believe technology should empower businesses. Since 2024, we've delivered 200+ projects across 15 countries.</p>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem;">
+        {[{v:'200+',l:'Projects'},{v:'15+',l:'Countries'},{v:'99%',l:'Satisfaction'},{v:'48h',l:'Avg Delivery'}].map(s=>(<div><h3 style="font-size:2rem;font-weight:900;">{s.v}</h3><p style="font-size:0.8rem;color:#888;margin-top:0.25rem;">{s.l}</p></div>))}
+      </div>
+    </div>
+  </section>
+  <section style="padding:5rem 0;text-align:center;background:white;">
+    <h2 style="font-size:2rem;font-weight:900;color:#111;">Let's Build Together</h2>
+    <p style="color:#888;margin-top:0.5rem;">Ready to transform your digital presence?</p>
+    <a href="#" style="display:inline-block;margin-top:1.5rem;padding:0.875rem 2rem;background:#111;color:white;border-radius:999px;font-weight:700;text-decoration:none;">Start a Project</a>
+  </section>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+<BaseLayout title="Contact — NexaForge">
+  <Header />
+  <section class="split-hero">
+    <div class="container split-inner">
+      <div>
+        <span class="badge">Contact Us</span>
+        <h1 class="split-title">Let's Build Something Great</h1>
+        <p class="split-subtitle">Tell us about your project. We'll respond within 24 hours with a plan and timeline.</p>
+        <div style="margin-top:2rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
+            <span style="font-size:1.5rem;">✉️</span>
+            <div><div style="font-weight:700;">Email</div><div style="color:var(--text-muted);">hello@nexaforge.dev</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
+            <span style="font-size:1.5rem;">💬</span>
+            <div><div style="font-weight:700;">Response Time</div><div style="color:var(--text-muted);">Within 24 hours</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <span style="font-size:1.5rem;">🌍</span>
+            <div><div style="font-weight:700;">Location</div><div style="color:var(--text-muted);">Remote — Worldwide</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="split-visual">
+        <div class="split-visual-inner">
+          <div class="visual-bar"><div class="visual-dot"></div><div class="visual-dot"></div><div class="visual-dot"></div></div>
+          <div style="padding:1rem 0;">
+            <div style="margin-bottom:1rem;"><div style="font-size:0.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Project Type</div><div style="background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:0.5rem;padding:0.75rem;color:var(--text-muted);">Web Application</div></div>
+            <div style="margin-bottom:1rem;"><div style="font-size:0.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Budget Range</div><div style="background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:0.5rem;padding:0.75rem;color:var(--text-muted);">$2,000 - $5,000</div></div>
+            <div style="margin-bottom:1rem;"><div style="font-size:0.75rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.5rem;">Timeline</div><div style="background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:0.5rem;padding:0.75rem;color:var(--text-muted);">1-2 weeks</div></div>
+            <a href="mailto:hello@nexaforge.dev" class="btn btn-primary btn-block" style="margin-top:1rem;">Send Us a Message →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</BaseLayout>

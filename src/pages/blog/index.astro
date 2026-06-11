@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const featured = { title: 'The Complete Guide to AI-Assisted Development in 2026', excerpt: 'How natural language programming is transforming the way we build software — and why speed is the new competitive advantage.', date: '2026-01-15', category: 'Guide', readTime: '12 min' };
+
+const posts = [
+  { title: 'Why Static Sites Are Winning', excerpt: 'Performance, security, and simplicity make static-first architecture the default.', date: '2026-01-12', category: 'Engineering', readTime: '6 min' },
+  { title: '5 Python Scripts Every Startup Needs', excerpt: 'Automation scripts that save 10+ hours per week.', date: '2026-01-10', category: 'Automation', readTime: '5 min' },
+  { title: 'How We Hit 99/100 Lighthouse', excerpt: 'The exact techniques behind our performance-first approach.', date: '2026-01-08', category: 'Performance', readTime: '7 min' },
+  { title: 'Decap CMS vs WordPress', excerpt: 'Git-based CMS vs traditional WordPress for small businesses.', date: '2026-01-05', category: 'CMS', readTime: '8 min' },
+  { title: 'Ship Your MVP in 48 Hours', excerpt: 'A playbook for launching your minimum viable product over a weekend.', date: '2026-01-03', category: 'Product', readTime: '5 min' },
+];
+---
+<BaseLayout title="Blog — NexaForge">
+  <Header />
+
+  <!-- Featured -->
+  <section class="section" style="padding-top:4rem;">
+    <div class="container">
+      <div class="card" style="display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;overflow:hidden;">
+        <div style="padding:2.5rem;display:flex;flex-direction:column;justify-content:center;">
+          <span class="badge">{featured.category}</span>
+          <h1 style="font-size:2rem;font-weight:800;margin:1rem 0;line-height:1.2;">{featured.title}</h1>
+          <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1rem;">{featured.excerpt}</p>
+          <div style="display:flex;gap:0.5rem;color:var(--text-muted);font-size:0.85rem;margin-bottom:1.5rem;"><span>{featured.date}</span><span>·</span><span>{featured.readTime}</span></div>
+          <a href="#" class="btn btn-primary">Read Article →</a>
+        </div>
+        <div style="background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;min-height:300px;"><span style="font-size:5rem;">📝</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <h2 class="section-title">Latest Articles</h2>
+      <div style="margin-top:2rem;">
+        {posts.map((post) => (
+          <article style="padding:1.5rem 0;border-bottom:1px solid var(--border);">
+            <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.75rem;"><span class="badge">{post.category}</span><span style="font-size:0.8rem;color:var(--text-muted);">{post.date}</span></div>
+            <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:0.5rem;"><a href="#" style="color:var(--text);">{post.title}</a></h3>
+            <p style="color:var(--text-muted);font-size:0.95rem;">{post.excerpt}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+  <Footer />
+</BaseLayout>

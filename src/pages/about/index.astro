@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+<BaseLayout title="About — NexaForge">
+  <Header />
+  <section class="split-hero">
+    <div class="container split-inner">
+      <div>
+        <span class="badge">About Us</span>
+        <h1 class="split-title">We Build the Future of Development</h1>
+        <p class="split-subtitle">NexaForge was founded with a simple belief: building software should be fast, accessible, and enjoyable. We combine AI-assisted development with deep engineering expertise to deliver production-ready applications in hours, not months.</p>
+      </div>
+      <div class="split-visual">
+        <div class="split-visual-inner">
+          <div class="visual-bar"><div class="visual-dot"></div><div class="visual-dot"></div><div class="visual-dot"></div></div>
+          <div style="padding:1rem 0;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div class="visual-card-mini"><div class="mini-label">Founded</div><div class="mini-value" style="color:var(--primary);">2024</div></div>
+              <div class="visual-card-mini"><div class="mini-label">Team</div><div class="mini-value" style="color:var(--secondary);">12</div></div>
+              <div class="visual-card-mini"><div class="mini-label">Projects</div><div class="mini-value" style="color:var(--success);">200+</div></div>
+              <div class="visual-card-mini"><div class="mini-label">Countries</div><div class="mini-value" style="color:var(--accent);">15+</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="text-center"><h2 class="section-title">Our Mission</h2><p class="section-subtitle">Democratize software development through AI, making it possible for anyone with an idea to build and ship production-ready applications.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="text-center"><h2 class="section-title">Our Values</h2></div>
+      <div class="grid grid-3" style="margin-top:2rem;">
+        <div class="card feature-card"><div class="feature-icon">⚡</div><div class="feature-title">Speed First</div><div class="feature-desc">We measure success in hours, not sprints. Every workflow is optimized for rapid delivery.</div></div>
+        <div class="card feature-card"><div class="feature-icon">🎯</div><div class="feature-title">Quality Always</div><div class="feature-desc">Fast doesn't mean sloppy. Every project meets production-grade standards with 99/100 Lighthouse scores.</div></div>
+        <div class="card feature-card"><div class="feature-icon">🤝</div><div class="feature-title">Client Ownership</div><div class="feature-desc">Full source code handover. No vendor lock-in. Your code, your infrastructure, your future.</div></div>
+      </div>
+    </div>
+  </section>
+  <Footer />
+</BaseLayout>
